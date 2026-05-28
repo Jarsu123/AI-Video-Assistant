@@ -1,0 +1,9 @@
+ffmpeg/
+myenv/
+downloads/
+.env
+
+
+Add-Content .gitignore "__pycache__/" Add-Content .gitignore "vector_db/" Add-Content .gitignore "downloades/"downloades/
+__pycache__/
+vector_db/
